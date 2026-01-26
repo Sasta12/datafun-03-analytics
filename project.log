@@ -90,3 +90,101 @@
 2026-01-21 10:32:56 | INFO | P03 | github_actions=False
 2026-01-21 10:32:56 | INFO | P03 | START main()
 2026-01-21 10:32:56 | INFO | P03 | END main()
+2026-01-26 13:28:17 | INFO | P03 | === RUN START ===
+2026-01-26 13:28:17 | INFO | P03 | project=Pipelines: Read, Process, Verify, Write (ETVL)
+2026-01-26 13:28:17 | INFO | P03 | repo_dir=datafun-03-analytics
+2026-01-26 13:28:17 | INFO | P03 | python=3.14.2
+2026-01-26 13:28:17 | INFO | P03 | os=Darwin 25.2.0
+2026-01-26 13:28:17 | INFO | P03 | shell=zsh
+2026-01-26 13:28:17 | INFO | P03 | cwd=.
+2026-01-26 13:28:17 | INFO | P03 | github_actions=False
+2026-01-26 13:28:17 | INFO | P03 | START main()
+2026-01-26 13:28:17 | INFO | P03 | CSV: START
+2026-01-26 13:28:17 | INFO | P03 | CSV: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/csv_ladder_score_stats.txt
+2026-01-26 13:28:17 | INFO | P03 | CSV: END
+2026-01-26 13:28:17 | INFO | P03 | XLSX: START
+2026-01-26 13:28:17 | INFO | P03 | XLSX: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/xlsx_feedback_github_count.txt
+2026-01-26 13:28:17 | INFO | P03 | XLSX: END
+2026-01-26 13:28:17 | INFO | P03 | JSON: START
+2026-01-26 13:28:17 | INFO | P03 | JSON: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/json_astronauts_by_craft.txt
+2026-01-26 13:28:17 | INFO | P03 | JSON: END
+2026-01-26 13:28:17 | INFO | P03 | TXT: START
+2026-01-26 13:28:17 | INFO | P03 | TXT: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/txt_summary.txt
+2026-01-26 13:28:17 | INFO | P03 | TXT: END
+2026-01-26 13:28:17 | INFO | P03 | END main()
+2026-01-26 13:30:26 | INFO | P03 | === RUN START ===
+2026-01-26 13:30:26 | INFO | P03 | project=Pipelines: Read, Process, Verify, Write (ETVL)
+2026-01-26 13:30:26 | INFO | P03 | repo_dir=datafun-03-analytics
+2026-01-26 13:30:26 | INFO | P03 | python=3.14.2
+2026-01-26 13:30:26 | INFO | P03 | os=Darwin 25.2.0
+2026-01-26 13:30:26 | INFO | P03 | shell=zsh
+2026-01-26 13:30:26 | INFO | P03 | cwd=.
+2026-01-26 13:30:26 | INFO | P03 | github_actions=False
+2026-01-26 13:30:26 | INFO | P03 | START main()
+2026-01-26 13:30:26 | INFO | P03 | CSV: START
+2026-01-26 13:30:26 | INFO | P03 | CSV: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/csv_ladder_score_stats.txt
+2026-01-26 13:30:26 | INFO | P03 | CSV: END
+2026-01-26 13:30:26 | INFO | P03 | XLSX: START
+2026-01-26 13:30:26 | INFO | P03 | XLSX: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/xlsx_feedback_github_count.txt
+2026-01-26 13:30:26 | INFO | P03 | XLSX: END
+2026-01-26 13:30:26 | INFO | P03 | JSON: START
+2026-01-26 13:30:26 | INFO | P03 | JSON: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/json_astronauts_by_craft.txt
+2026-01-26 13:30:26 | INFO | P03 | JSON: END
+2026-01-26 13:30:26 | INFO | P03 | TXT: START
+2026-01-26 13:30:26 | INFO | P03 | TXT: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/txt_summary.txt
+2026-01-26 13:30:26 | INFO | P03 | TXT: END
+2026-01-26 13:30:26 | INFO | P03 | END main()
+2026-01-26 13:34:38 | INFO | P03 | === RUN START ===
+2026-01-26 13:34:38 | INFO | P03 | project=Pipelines: Read, Process, Verify, Write (ETVL)
+2026-01-26 13:34:38 | INFO | P03 | repo_dir=datafun-03-analytics
+2026-01-26 13:34:38 | INFO | P03 | python=3.14.2
+2026-01-26 13:34:38 | INFO | P03 | os=Darwin 25.2.0
+2026-01-26 13:34:38 | INFO | P03 | shell=zsh
+2026-01-26 13:34:38 | INFO | P03 | cwd=.
+2026-01-26 13:34:38 | INFO | P03 | github_actions=False
+2026-01-26 13:34:38 | INFO | P03 | START main()
+2026-01-26 13:34:38 | INFO | P03 | CSV: START
+2026-01-26 13:34:38 | INFO | P03 | CSV: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/csv_ladder_score_stats.txt
+2026-01-26 13:34:38 | INFO | P03 | CSV: END
+2026-01-26 13:34:38 | INFO | P03 | XLSX: START
+2026-01-26 13:34:38 | INFO | P03 | XLSX: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/xlsx_feedback_github_count.txt
+2026-01-26 13:34:38 | INFO | P03 | XLSX: END
+2026-01-26 13:34:38 | INFO | P03 | JSON: START
+2026-01-26 13:34:38 | INFO | P03 | JSON: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/json_astronauts_by_craft.txt
+2026-01-26 13:34:38 | INFO | P03 | JSON: END
+2026-01-26 13:34:38 | INFO | P03 | TXT: START
+2026-01-26 13:34:38 | INFO | P03 | TXT: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/txt_summary.txt
+2026-01-26 13:34:38 | INFO | P03 | TXT: END
+2026-01-26 13:34:38 | INFO | P03 | END main()
+2026-01-26 13:40:27 | INFO | P03 | === RUN START ===
+2026-01-26 13:40:27 | INFO | P03 | project=Pipelines: Read, Process, Verify, Write (ETVL)
+2026-01-26 13:40:27 | INFO | P03 | repo_dir=datafun-03-analytics
+2026-01-26 13:40:27 | INFO | P03 | python=3.14.2
+2026-01-26 13:40:27 | INFO | P03 | os=Darwin 25.2.0
+2026-01-26 13:40:27 | INFO | P03 | shell=zsh
+2026-01-26 13:40:27 | INFO | P03 | cwd=.
+2026-01-26 13:40:27 | INFO | P03 | github_actions=False
+2026-01-26 13:40:27 | INFO | P03 | START main()
+2026-01-26 13:40:27 | INFO | P03 | CSV: START
+2026-01-26 13:40:27 | INFO | P03 | CSV: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/csv_ladder_score_stats.txt
+2026-01-26 13:40:27 | INFO | P03 | CSV: END
+2026-01-26 13:40:27 | INFO | P03 | XLSX: START
+2026-01-26 13:40:27 | INFO | P03 | XLSX: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/xlsx_feedback_github_count.txt
+2026-01-26 13:40:27 | INFO | P03 | XLSX: END
+2026-01-26 13:40:27 | INFO | P03 | JSON: START
+2026-01-26 13:40:27 | INFO | P03 | JSON: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/json_astronauts_by_craft.txt
+2026-01-26 13:40:27 | INFO | P03 | JSON: END
+2026-01-26 13:40:27 | INFO | P03 | TXT: START
+2026-01-26 13:40:27 | INFO | P03 | TXT: wrote /Users/shann/Repos/confusedrepo/datafun-03-analytics/data/processed/txt_summary.txt
+2026-01-26 13:40:27 | INFO | P03 | TXT: END
+2026-01-26 13:40:27 | INFO | P03 | END main()
+2026-01-26 13:40:39 | INFO | P03 | === RUN START ===
+2026-01-26 13:40:39 | INFO | P03 | project=Pipelines: Read, Process, Verify, Write (ETVL)
+2026-01-26 13:40:39 | INFO | P03 | repo_dir=datafun-03-analytics
+2026-01-26 13:40:39 | INFO | P03 | python=3.14.2
+2026-01-26 13:40:39 | INFO | P03 | os=Darwin 25.2.0
+2026-01-26 13:40:39 | INFO | P03 | shell=zsh
+2026-01-26 13:40:39 | INFO | P03 | cwd=.
+2026-01-26 13:40:39 | INFO | P03 | github_actions=False
+2026-01-26 13:40:39 | INFO | P03 | START main()
+2026-01-26 13:40:39 | INFO | P03 | END main()
