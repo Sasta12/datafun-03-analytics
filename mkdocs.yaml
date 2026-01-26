@@ -9,18 +9,18 @@
 # WHY: This data file provides the site structure and settings
 
 site_name: "Project Documentation"
-#TODO: Change to your GitHub Pages URL.
-site_url: https://denisecase.github.io/datafun-03-analytics/
-#TODO: Change to your GitHub repository URL.
-repo_url: https://github.com/denisecase/datafun-03-analytics
+#: Change to your GitHub Pages URL.
+site_url: https://sasta12.github.io/datafun-03-analytics/
+#: Change to your GitHub repository URL.
+repo_url: https://github.com/Sasta12/datafun-03-analytics.git
 site_description: Project documentation.
 docs_dir: docs
 site_dir: site
 extra:
   social:
     - icon: fontawesome/brands/github
-      #TODO: Change to your GitHub repository URL.
-      link: https://github.com/denisecase/datafun-03-analytics
+      #: Change to your GitHub repository URL.
+      link: https://github.com/Sasta12/datafun-03-analytics.git
 
 # WHY: Material theme is industry standard, well-documented
 theme:
